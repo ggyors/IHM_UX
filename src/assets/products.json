@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "image": "https://png.pngtree.com/png-clipart/20230113/ourmid/pngtree-red-fresh-tomato-with-green-leaf-png-image_6561484.png",
+    "title": "Tomates d'Espagne",
+    "category": "fruit"
+  },
+  {
+    "id": 2,
+    "image": "https://images.rawpixel.com/image_png_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTA4L3B4MTMyNDAyMS1pbWFnZS1qb2I2MjEtMDEucG5n.png",
+    "title": "Poires bien nulles",
+    "category": "fruit"
+  },
+  {
+    "id": 3,
+    "image": "https://png.pngtree.com/element_our/20200609/ourmid/pngtree-daily-necessities-wipes-image_2233008.jpg",
+    "title": "Lingettes de fou",
+    "category": "hygiene"
+  },
+  {
+    "id": 4,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/WFromage.png",
+    "title": "Fromage zinzin",
+    "category": "frais"
+  },
+  {
+    "id": 5,
+    "image": "https://www.plaineduroussillon.com/wp-content/uploads/2017/06/Salade.png",
+    "title": "Laitue fraîche",
+    "category": "legume"
+  },
+  {
+    "id": 6,
+    "image": "https://png.pngtree.com/png-clipart/20230414/ourmid/pngtree-pair-of-strawberries-png-image_6706575.png",
+    "title": "Fraises sucrées",
+    "category": "fruit"
+  },
+  {
+    "id": 7,
+    "image": "https://e7.pngegg.com/pngimages/643/554/png-clipart-apple-juice-apple-natural-foods-food.png",
+    "title": "Pommes rouges",
+    "category": "fruit"
+  },
+  {
+    "id": 8,
+    "image": "https://static.vecteezy.com/system/resources/previews/029/285/602/non_2x/cabbage-cabbage-cabbage-vegetables-cabbage-clipart-transparent-background-ai-generative-free-png.png",
+    "title": "Choux verts",
+    "category": "legume"
+  },
+  {
+    "id": 9,
+    "image": "https://www.fondation-louisbonduelle.org/wp-content/uploads/2016/11/banane-plantain-legumes-bonduelle.png",
+    "title": "Bananes plantain",
+    "category": "fruit"
+  },
+  {
+    "id": 10,
+    "image": "https://png.pngtree.com/element_our/png/20180903/orange-png-png_75700.jpg",
+    "title": "Oranges juteuses",
+    "category": "fruit"
+  },
+  {
+    "id": 11,
+    "image": "https://w7.pngwing.com/pngs/784/472/png-transparent-brie-milk-gruyere-cheese-camembert-limburger-milk-cream-food-cheese-thumbnail.png",
+    "title": "Camembert crémeux",
+    "category": "frais"
+  }
+]
